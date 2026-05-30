@@ -1,0 +1,6 @@
+{
+  "name": "Notes Maker",
+  "description": "A beautiful, responsive note-taking and checklist app with categorized folders, instant search, tagging, custom colors, and robust offline persistence inside your browser's secure cache.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
